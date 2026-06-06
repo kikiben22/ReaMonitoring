@@ -1,0 +1,70 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter analyze lib/screens/patients_screen.dart lib/screens/ordonnance_screen.dart lib/services/pdf_service.dart
+
+## exception
+
+_Exception: Exception: analysis server exited with code -1073740791 and output:
+[stdout] {"event":"server.connected","params":{"version":"1.40.1","pid":3076}}
+[stdout] {"id":"1"}
+[stdout] {"event":"server.status","params":{"analysis":{"isAnalyzing":true}}}
+[stderr] ../../runtime/vm/zone.cc: 96: error: Out of memory.
+[stderr] version=3.11.4 (stable) (Tue Mar 24 01:02:20 2026 -0700) on "windows_x64"
+[stderr] pid=3076, thread=10656, isolate_group=main(000001FDE61831B0), isolate=(nil)(0000000000000000)
+[stderr] os=windows, arch=x64, comp=no, sim=no
+[stderr] isolate_instructions=1fde47b0000, vm_instructions=7ff758008400
+[stderr] fp=b3357fd780, sp=b3357fd738, pc=7ff7582ecca3
+[stderr]   pc 0x00007ff7582ecca3 fp 0x000000b3357fd780 Dart_DetectNullSafety+0x2dc1c3
+[stderr] -- End of DumpStackTrace
+[stderr] ../../runtime/vm/zone.cc: 96: error: Out of memory.
+[stderr] Aborting reentrant request for stack trace.
+
+```
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.41.6, on Microsoft Windows [version 10.0.26200.8328], locale fr-FR) [220ms]
+    • Flutter version 3.41.6 on channel stable at C:\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision db50e20168 (8 weeks ago), 2026-03-25 16:21:00 -0700
+    • Engine revision 425cfb54d0
+    • Dart version 3.11.4
+    • DevTools version 2.54.2
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Windows Version (11 Famille 64-bit, 25H2, 2009) [1 874ms]
+
+[!] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [409ms]
+    • Android SDK at C:\Users\DELL\AppData\Local\Android\sdk
+    • Emulator version 36.2.12.0 (build_id 14214601) (CL:N/A)
+    ✗ cmdline-tools component is missing.
+      Try installing or updating Android Studio.
+      Alternatively, download the tools from https://developer.android.com/studio#command-line-tools-only and make sure to set the ANDROID_HOME environment variable.
+      See https://developer.android.com/studio/command-line for more details.
+    ✗ Android license status unknown.
+      Run `flutter doctor --android-licenses` to accept the SDK licenses.
+      See https://flutter.dev/to/windows-android-setup for more details.
+
+[✓] Chrome - develop for the web [9ms]
+    • Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[✗] Visual Studio - develop Windows apps [8ms]
+    ✗ Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[✓] Connected device (3 available) [238ms]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [version 10.0.26200.8328]
+    • Chrome (web)      • chrome  • web-javascript • Google Chrome 148.0.7778.168
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 148.0.3967.54
+
+[✓] Network resources [1 315ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 2 categories.
+```

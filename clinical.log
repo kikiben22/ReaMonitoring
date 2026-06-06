@@ -1,0 +1,21 @@
+INFO:     Started server process [14696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8082 (Press CTRL+C to quit)
+ARIA - Service IA Medical REA
+100% local - aucune connexion internet requise
+52 medicaments | 11 protocoles | 6 urgences
+http://localhost:8082
+INFO:     127.0.0.1:57711 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57715 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52727 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61745 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61745 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61745 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61745 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61755 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61755 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61755 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61641 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50331 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58062 - "POST /api/chat HTTP/1.1" 200 OK
